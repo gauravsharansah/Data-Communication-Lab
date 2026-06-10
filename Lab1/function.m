@@ -1,0 +1,18 @@
+k=1:30;
+f=exp(0.5*k);
+fprintf("Max value of function is\n")
+disp(max(f))
+fprintf("Min value of function is")
+disp(min(f))
+fprintf("Sum of all values of function is")
+disp(sum(f))
+fprintf("Product of all values of function is")
+disp(prod(f))
+fprintf("Mean of all values of function is")
+disp(mean(f))
+fprintf("variance of all values of function is")
+disp(var(f))
+fprintf("Dimension of function is")
+disp(ndims(f))
+fprintf("Length of function is")
+disp(length(f))
