@@ -4,10 +4,10 @@ w0 = 0.15*pi;
 
 n = -T/2:t_step:T/2;
 
-% Generate Signal
+% 1. Generate Signal
 x = exp(1i * w0 * n);
 
-% Time-reversal: since n is symmetric about 0
+% 2. Time-reversal: since n is symmetric about 0
 x_flipped = fliplr(x);
 
 % 3. Even/Odd Decomposition
